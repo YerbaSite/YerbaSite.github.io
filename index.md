@@ -98,8 +98,10 @@ My research focuses on **LLM for Code** — enabling large language models to ef
           <a class="pill" href="https://www.preprints.org/manuscript/202605.2065">📚 Survey <span class="v">EMNLP '26</span></a>
         </div></div>
       </li>
-      <li><div class="leaf-wrap"><span class="nd nd-sub">Output Efficiency</span>
+      <li><div class="leaf-wrap"><span class="nd nd-sub">Reasoning &amp; Output Efficiency</span>
         <div class="pills">
+          <a class="pill" href="https://arxiv.org/abs/2610.34943">🧩 Reasoning Patterns <span class="v">Preprint</span></a>
+          <a class="pill" href="https://arxiv.org/abs/2608.16425">⏱️ ParaTempo <span class="v">Preprint</span></a>
           <a class="pill" href="https://arxiv.org/abs/2601.05110">🔀 GlimpRouter <span class="v">ACL '26 Findings</span></a>
           <a class="pill" href="https://arxiv.org/abs/2508.05988">⚡ ASAP <span class="v">EMNLP '26 Findings</span></a>
           <a class="pill" href="https://arxiv.org/abs/2603.27850">🛠️ EffiSkill <span class="v">Preprint</span></a>
@@ -113,6 +115,8 @@ My research focuses on **LLM for Code** — enabling large language models to ef
     <ul>
       <li><div class="leaf-wrap"><span class="nd nd-sub">Generation</span>
         <div class="pills">
+          <a class="pill" href="https://arxiv.org/abs/2609.15381">⚔️ TRAIL <span class="v">Preprint</span></a>
+          <a class="pill" href="https://arxiv.org/abs/2608.19854">🏗️ Repo0 <span class="v">Preprint</span></a>
           <a class="pill" href="https://www.computer.org/csdl/proceedings-article/icse/2025/056900a051/215aWoRvPCE">🔍 DetectCodeGPT <span class="v">ICSE '25</span></a>
           <a class="pill" href="https://arxiv.org/abs/2601.00376">📝 InlineCoder <span class="v">FSE '26</span></a>
           <a class="pill" href="https://arxiv.org/abs/2508.04295">🦀 EVOC2RUST <span class="v">ICSE '26 SEIP</span></a>
@@ -136,6 +140,7 @@ My research focuses on **LLM for Code** — enabling large language models to ef
       <li><div class="leaf-wrap"><span class="nd nd-sub">Agentic Coding</span>
         <div class="pills">
           <a class="pill" href="https://arxiv.org/abs/2610.33129">🔱 SpecBuild <span class="v">Preprint</span></a>
+          <a class="pill" href="https://arxiv.org/abs/2608.18933">🔨 SkillForge <span class="v">Preprint</span></a>
           <a class="pill" href="https://arxiv.org/abs/2606.28436">🐳 Dockerless <span class="v">EMNLP '26</span></a>
           <a class="pill" href="https://arxiv.org/pdf/2606.14066v1">🚀 FastContext <span class="v">EMNLP '26 Findings</span></a>
           <a class="pill" href="#selected-publications">🗂️ HELM <span class="v">EMNLP '26</span></a>
@@ -150,7 +155,11 @@ My research focuses on **LLM for Code** — enabling large language models to ef
       </li>
       <li><div class="leaf-wrap"><span class="nd nd-sub">Benchmarking &amp; Reliability</span>
         <div class="pills">
+          <a class="pill" href="https://arxiv.org/abs/2611.01484">🔗 CrossSWE <span class="v">Preprint</span></a>
+          <a class="pill" href="https://arxiv.org/abs/2610.21359">🏭 SWE-at-Scale <span class="v">Preprint</span></a>
+          <a class="pill" href="https://arxiv.org/abs/2610.07557">🔍 CheckerBench <span class="v">Preprint</span></a>
           <a class="pill" href="https://arxiv.org/abs/2609.02783">⏩ EarlyEval <span class="v">Preprint</span></a>
+          <a class="pill" href="https://arxiv.org/abs/2609.27891">🐈 SchrodingerRepo <span class="v">Preprint</span></a>
           <a class="pill" href="https://arxiv.org/abs/2509.14635">🧐 SWE-QA <span class="v">ACL '26 Findings</span></a>
           <a class="pill" href="https://arxiv.org/abs/2608.09802">🌊 SWE-Bench ProMax <span class="v">COLM '26</span></a>
           <a class="pill" href="https://arxiv.org/abs/2607.01211">📊 PerfOpt Bench <span class="v">ICSE '27</span></a>
@@ -414,6 +423,10 @@ My research focuses on **LLM for Code** — enabling large language models to ef
   [Preprint](https://arxiv.org/abs/2606.09577)  
   <u><strong>Yuling Shi</strong></u>†, Caiqi Zhang†, Yuexian Li, Haopeng Wang, Yeheng Chen, Nigel Collier, Xiaodong Gu
 
+- <strong><span style="color: #03396c;">CrossSWE: Benchmarking Cross-Repository Joint Development for Coding Agents</span></strong><br>
+  [Preprint](https://arxiv.org/abs/2611.01484)<br>
+  Silin Chen†, <u><strong>Yuling Shi</strong></u>†, Heng Lian, Zihan Zhang, Xiaodong Gu, Haotian Lin, Zhensu Sun
+
 - <strong><span style="color: #03396c;">SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents</span></strong>  
   [Preprint](https://arxiv.org/abs/2601.16746)  
   Yuhang Wang†, <u><strong>Yuling Shi</strong></u>†, Mo Yang, Rongrui Zhang, Shilin He, Heng Lian, Yuting Chen, Siyu Ye, Kai Cai, Xiaodong Gu
@@ -429,6 +442,38 @@ My research focuses on **LLM for Code** — enabling large language models to ef
 
 <details class="pub-collapsible" markdown="1">
 <summary><strong>Other Preprints</strong> — click to expand</summary>
+
+- <strong><span style="color: #03396c;">Reasoning Patterns for Efficient AI Coding: An Empirical Study</span></strong><br>
+  [Preprint](https://arxiv.org/abs/2610.34943)<br>
+  Zhe Yin, <u><strong>Yuling Shi</strong></u>, Xiaodong Gu, Beijun Shen
+
+- <strong><span style="color: #03396c;">SWE-at-Scale: Scalable Issue Synthesis from Historical Bug Fixes</span></strong><br>
+  [Preprint](https://arxiv.org/abs/2610.21359)<br>
+  Silin Chen, Zihan Zhang, Xiaodong Gu, Jiale Huang, <u><strong>Yuling Shi</strong></u>, Han Li, Zhao Shan, Chengcheng Wan, Zhensu Sun, Haibing Guan
+
+- <strong><span style="color: #03396c;">CheckerBench: Can Long-Horizon Agents Synthesize Static-Analysis Checkers?</span></strong><br>
+  [Preprint](https://arxiv.org/abs/2610.07557)<br>
+  Hang He, Li Wang, Hao Chen, Yuchen Shao, <u><strong>Yuling Shi</strong></u>, Lisheng Wang, Peiyang Liu, Goose Lin, Zaiyuan Wang, Haiying Sun, Ting Su, Chengcheng Wan
+
+- <strong><span style="color: #03396c;">Translator vs. Challenger: Adversarial Agentic Learning for C-to-Rust Translation</span></strong><br>
+  [Preprint](https://arxiv.org/abs/2609.15381)<br>
+  Chaofan Wang, Xiaodong Gu, <u><strong>Yuling Shi</strong></u>, Chao Hu, Beijun Shen
+
+- <strong><span style="color: #03396c;">Schrödinger's Code Repository: Have LLMs Learned SWE-bench or Memorized It?</span></strong><br>
+  [Preprint](https://arxiv.org/abs/2609.27891)<br>
+  Silin Chen, Yufei Yang, Xiaodong Gu, <u><strong>Yuling Shi</strong></u>, Chengcheng Wan, Haibing Guan
+
+- <strong><span style="color: #03396c;">Repo0: Design-Driven Zero-to-All Code Generation</span></strong><br>
+  [Preprint](https://arxiv.org/abs/2608.19854)<br>
+  Silin Chen, Haoyi Teng, Xiaodong Gu, <u><strong>Yuling Shi</strong></u>, Jiale Huang, Yongpan Wang, Hongyu Zhang, Haibing Guan
+
+- <strong><span style="color: #03396c;">SkillForge: Self-Distilling Agents for Project-Specific Issue Resolution</span></strong><br>
+  [Preprint](https://arxiv.org/abs/2608.18933)<br>
+  Silin Chen, Han Li, Xiaodong Gu, <u><strong>Yuling Shi</strong></u>, Haibing Guan
+
+- <strong><span style="color: #03396c;">ParaTempo: Efficient Parallel Reasoning via Temporal Confidence</span></strong><br>
+  [Preprint](https://arxiv.org/abs/2608.16425)<br>
+  Xuteng Zhang, Wenhao Zeng, Xiaodong Gu, Chao Hu, Haotian Lin, <u><strong>Yuling Shi</strong></u>, Min Wang, Beijun Shen
 
 - <strong><span style="color: #03396c;">Know Before Fix: QA-Driven Repository Knowledge Acquisition for Software Issue Resolution</span></strong><br>
   [Preprint](https://arxiv.org/abs/2607.11111)<br>
