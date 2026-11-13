@@ -93,7 +93,7 @@ My research focuses on **LLM for Code** — enabling large language models to ef
           <a class="pill" href="https://arxiv.org/abs/2602.01785">👁️ CodeOCR <span class="v">ISSTA '26</span></a>
           <a class="pill" href="https://arxiv.org/abs/2606.14061">🗺️ SeeRepo <span class="v">ASE '26</span></a>
           <a class="pill" href="https://arxiv.org/abs/2601.16746">✂️ SWE-Pruner <span class="v">Preprint</span></a>
-          <a class="pill" href="https://arxiv.org/abs/2607.18213">✂️ SWE-Pruner Pro <span class="v">Preprint</span></a>
+          <a class="pill" href="https://arxiv.org/abs/2607.18213">✂️ SWE-Pruner Pro <span class="v">EACL '27 Findings</span></a>
           <a class="pill" href="https://arxiv.org/abs/2503.10720">🎯 AttentionRAG <span class="v">ACL '25 KnowFM</span></a>
           <a class="pill" href="https://www.preprints.org/manuscript/202605.2065">📚 Survey <span class="v">EMNLP '26</span></a>
         </div></div>
@@ -104,7 +104,7 @@ My research focuses on **LLM for Code** — enabling large language models to ef
           <a class="pill" href="https://arxiv.org/abs/2608.16425">⏱️ ParaTempo <span class="v">Preprint</span></a>
           <a class="pill" href="https://arxiv.org/abs/2601.05110">🔀 GlimpRouter <span class="v">ACL '26 Findings</span></a>
           <a class="pill" href="https://arxiv.org/abs/2508.05988">⚡ ASAP <span class="v">EMNLP '26 Findings</span></a>
-          <a class="pill" href="https://arxiv.org/abs/2603.27850">🛠️ EffiSkill <span class="v">Preprint</span></a>
+          <a class="pill" href="https://arxiv.org/abs/2603.27850">🛠️ EffiSkill <span class="v">EACL '27 Findings</span></a>
           <a class="pill" href="https://openreview.net/forum?id=33073">🪞 SRPO <span class="v">ICML '26</span></a>
         </div></div>
       </li>
@@ -182,6 +182,7 @@ My research focuses on **LLM for Code** — enabling large language models to ef
 
 <div class="news-scroll" markdown="1" role="region" aria-label="News" tabindex="0">
 
+- <span style="color: #4f6d8c; font-weight: 600;">[2026.11]</span> Two papers accepted by EACL 2027
 - <span style="color: #4f6d8c; font-weight: 600;">[2026.10]</span> One paper accepted by ICSE 2027
 - <span style="color: #4f6d8c; font-weight: 600;">[2026.09]</span> Serving as Publicity Co-Chair of <a href="https://conf.researchr.org/series/aiware">AIware 2027</a>.
 <!-- - <span style="color: #4f6d8c; font-weight: 600;">[2026.02]</span> Received ACM SIGSOFT ICSE 2026 CAPS Grant (Travel Support) -->
@@ -286,6 +287,14 @@ My research focuses on **LLM for Code** — enabling large language models to ef
 
 <details class="pub-collapsible" markdown="1">
 <summary><strong>Other Peer Reviewed Papers</strong> — click to expand</summary>
+
+- <strong><span style="color: #03396c;">EffiSkill: Agent Skill Based Automated Code Efficiency Optimization</span></strong>  
+  [EACL 2027 Findings](https://arxiv.org/abs/2603.27850)  
+  Zimu Wang†, <u><strong>Yuling Shi</strong></u>†, Mengfan Li, Zijun Liu, Jie M. Zhang, Chengcheng Wan, Xiaodong Gu
+
+- <strong><span style="color: #03396c;">SWE-Pruner Pro: The Coder LLM Already Knows What to Prune</span></strong><br>
+  [EACL 2027 Findings](https://arxiv.org/abs/2607.18213)<br>
+  Yuhang Wang†, <u><strong>Yuling Shi</strong></u>†, Shaoqiu Zhang, Jialiang Liang, Shilin He, Siyu Ye, Yuting Chen, Kai Cai, Xiaodong Gu
 
 - <strong><span style="color: #03396c;">Are Performance-Optimization Benchmarks Reliably Measuring Coding Agents?</span></strong><br>
   [ICSE 2027](https://arxiv.org/abs/2607.01211)<br>
@@ -430,15 +439,6 @@ My research focuses on **LLM for Code** — enabling large language models to ef
 - <strong><span style="color: #03396c;">SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents</span></strong>  
   [Preprint](https://arxiv.org/abs/2601.16746)  
   Yuhang Wang†, <u><strong>Yuling Shi</strong></u>†, Mo Yang, Rongrui Zhang, Shilin He, Heng Lian, Yuting Chen, Siyu Ye, Kai Cai, Xiaodong Gu
-
-- <strong><span style="color: #03396c;">EffiSkill: Agent Skill Based Automated Code Efficiency Optimization</span></strong>  
-  [Preprint](https://arxiv.org/abs/2603.27850)  
-  Zimu Wang†, <u><strong>Yuling Shi</strong></u>†, Mengfan Li, Zijun Liu, Jie M. Zhang, Chengcheng Wan, Xiaodong Gu 
-
-- <strong><span style="color: #03396c;">SWE-Pruner Pro: The Coder LLM Already Knows What to Prune</span></strong><br>
-  [Preprint](https://arxiv.org/abs/2607.18213)<br>
-  Yuhang Wang†, <u><strong>Yuling Shi</strong></u>†, Shaoqiu Zhang, Jialiang Liang, Shilin He, Siyu Ye, Yuting Chen, Kai Cai, Xiaodong Gu
-
 
 <details class="pub-collapsible" markdown="1">
 <summary><strong>Other Preprints</strong> — click to expand</summary>
