@@ -16,8 +16,9 @@ We have multiple potential projects available with abundant computing resources!
 
 ## 🔬 Research Overview
 
-My research focuses on **LLM for Code** — enabling large language models to efficiently understand, correctly produce, and autonomously resolve real-world software engineering problems.
+My research focuses on **LLM for Code**, particularly on making coding agents efficient — cheaper to run and to evaluate. Looking ahead, I also want to make them reliable, especially through verification.
 
+{% comment %}
 {::nomarkdown}
 <div id="research-tree">
 <style>
@@ -177,7 +178,145 @@ My research focuses on **LLM for Code** — enabling large language models to ef
 </div>
 </div>
 {:/nomarkdown}
+{% endcomment %}
 
+{::nomarkdown}
+<div id="research-tree">
+<style>
+#research-tree {
+  margin: 1em 0 2em;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x pan-y;
+  -webkit-text-size-adjust: 100%;
+}
+/* horizontal tree layout */
+.htree { display: flex; align-items: flex-start; }
+.htree ul { display: flex; flex-direction: column; padding-left: 1.5em; position: relative; list-style: none; margin: 0; }
+.htree > ul { padding-left: 0; }
+.htree li { display: flex; align-items: center; position: relative; padding: 0.35em 0; }
+.htree ul ul > li::before {
+  content: ''; position: absolute; left: -1em; top: 0; height: 100%;
+  border-left: 1.5px solid #c5d5e0;
+}
+.htree ul ul > li:first-child::before { top: 50%; height: 50%; }
+.htree ul ul > li:last-child::before { height: 50%; }
+.htree ul ul > li:only-child::before { display: none; }
+.htree ul ul > li::after {
+  content: ''; position: absolute; left: -1em; top: 50%;
+  width: 1em; border-top: 1.5px solid #c5d5e0;
+}
+.htree ul ul > li:only-child::after { display: none; }
+/* nodes */
+.htree .nd {
+  display: inline-flex; align-items: center; padding: 5px 14px; border-radius: 20px;
+  font-size: 0.78rem; line-height: 1.4; white-space: nowrap; flex-shrink: 0;
+}
+.htree .nd-rq {
+  font-weight: 600; font-size: 0.78rem;
+  padding: 5px 16px; border-radius: 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  border: 1px solid #d8e4ed;
+  justify-content: center; min-width: 120px; box-sizing: border-box;
+}
+.htree .nd-rq.rq1 { background: #e8f4fd; color: #2c5282; }
+.htree .nd-rq.rq2 { background: #e0f2e9; color: #276749; }
+.htree .nd-rq.rq3 { background: #fef9ef; color: #744210; }
+.htree .nd-rq.rq4 { background: #f3ecfb; color: #553c9a; }
+.htree .nd-sub {
+  background: #f8f9fb; border: 1px solid #e2e8f0; color: #555;
+  font-weight: 600; font-size: 0.72rem; padding: 3px 10px; border-radius: 14px;
+}
+.htree .leaf-wrap { display: flex; align-items: center; }
+.htree .pills { display: flex; flex-wrap: wrap; gap: 4px; margin-left: 0.6em; max-width: 520px; }
+.htree .pill {
+  display: inline-block; padding: 2px 9px; border-radius: 12px;
+  font-size: 0.68rem; border: 1px solid #e8ecf1; background: #fff;
+  color: #444; text-decoration: none; transition: all 0.15s; white-space: nowrap;
+  touch-action: pan-x pan-y;
+}
+.htree a.pill:hover { background: #f0f4ff; border-color: #a4c2f4; }
+.htree .pill .v { font-size: 0.57rem; color: #aaa; margin-left: 2px; }
+@media (max-width: 768px) {
+  .htree ul { padding-left: 1.2em; }
+  .htree .pills { max-width: 50vw; }
+  .htree .nd { font-size: 0.7rem; padding: 3px 10px; }
+  .htree .nd-rq { min-width: 96px; }
+  /* Slightly larger than before: tiny link text encourages double-tap zoom on mobile */
+  .htree .pill { font-size: 0.72rem; padding: 4px 8px; }
+  .htree .pill .v { font-size: 0.62rem; }
+}
+</style>
+<div class="htree">
+<ul>
+  <li>
+    <span class="nd nd-rq rq1">Representation</span>
+    <ul>
+      <li><div class="leaf-wrap"><span class="nd nd-sub">Context Compression</span>
+        <div class="pills">
+          <a class="pill" href="https://arxiv.org/abs/2510.00446">🗜️ LongCodeZip <span class="v">ASE '25</span></a>
+        </div></div>
+      </li>
+      <li><div class="leaf-wrap"><span class="nd nd-sub">Visual Representation</span>
+        <div class="pills">
+          <a class="pill" href="https://arxiv.org/abs/2602.01785">👁️ CodeOCR <span class="v">ISSTA '26</span></a>
+          <a class="pill" href="https://arxiv.org/abs/2606.14061">🗺️ SeeRepo <span class="v">ASE '26</span></a>
+        </div></div>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <span class="nd nd-rq rq2">Execution</span>
+    <ul>
+      <li><div class="leaf-wrap"><span class="nd nd-sub">Context Pruning</span>
+        <div class="pills">
+          <a class="pill" href="https://arxiv.org/abs/2601.16746">✂️ SWE-Pruner <span class="v">Preprint</span></a>
+          <a class="pill" href="https://arxiv.org/abs/2607.18213">✂️ SWE-Pruner Pro <span class="v">EACL '27 Findings</span></a>
+        </div></div>
+      </li>
+      <li><div class="leaf-wrap"><span class="nd nd-sub">Repo Exploration</span>
+        <div class="pills">
+          <a class="pill" href="https://arxiv.org/pdf/2606.14066v1">🚀 FastContext <span class="v">EMNLP '26 Findings</span></a>
+        </div></div>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <span class="nd nd-rq rq3">Evaluation</span>
+    <ul>
+      <li><div class="leaf-wrap"><span class="nd nd-sub">Early Outcome Prediction</span>
+        <div class="pills">
+          <a class="pill" href="https://arxiv.org/abs/2609.02783">⏩ EarlyEval <span class="v">Preprint</span></a>
+        </div></div>
+      </li>
+      <li><div class="leaf-wrap"><span class="nd nd-sub">Fewer Benchmark Runs</span>
+        <div class="pills">
+          <span class="pill">🧪 TITRATE</span>
+        </div></div>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <span class="nd nd-rq rq4">Training</span>
+    <ul>
+      <li><div class="leaf-wrap"><span class="nd nd-sub">Cheaper RL Feedback</span>
+        <div class="pills">
+          <a class="pill" href="https://arxiv.org/abs/2606.28436">🐳 Dockerless <span class="v">EMNLP '26</span></a>
+        </div></div>
+      </li>
+      <li><div class="leaf-wrap"><span class="nd nd-sub">Faster Env Setup</span>
+        <div class="pills">
+          <a class="pill" href="https://arxiv.org/abs/2610.33129">🔱 SpecBuild <span class="v">Preprint</span></a>
+        </div></div>
+      </li>
+    </ul>
+  </li>
+</ul>
+</div>
+</div>
+{:/nomarkdown}
+
+{% comment %}
 ## &#x1F4F0; News
 
 <div class="news-scroll" markdown="1" role="region" aria-label="News" tabindex="0">
@@ -230,6 +369,7 @@ My research focuses on **LLM for Code** — enabling large language models to ef
 - <span style="color: #4f6d8c; font-weight: 600;">[2024.07]</span> One paper accepted by ICSE 2025
 
 </div>
+{% endcomment %}
 
 ## &#x1F4DD; Selected Publications 
 
@@ -237,25 +377,40 @@ My research focuses on **LLM for Code** — enabling large language models to ef
 
 ### Peer Reviewed
 
-- <strong><span style="color: #03396c;">SWE-Bench ProMax: Benchmarking Agents on Large-Scale Multilingual Code Refactoring</span></strong><br>
-  [COLM 2026](https://arxiv.org/pdf/2608.09802)<br>
-  <u><strong>Yuling Shi</strong></u>† Jinghan Xu†, Kelin Fu, Wenhao Zeng, Yingwei Ma, Shilin He, Lei Zhang, Yue Liu, Zelin Zhao, Terry Yue Zhuo, Jialun Cao, Siyu Ye, Tianyu Liu, Kai Cai, Shing-Chi Cheung, Xiaodong Gu
+- <strong><span style="color: #03396c;">LongCodeZip: Compress Long Context for Code Language Models</span></strong>  
+  [ASE 2025](https://arxiv.org/abs/2510.00446)  
+  <u><strong>Yuling Shi</strong></u>, Yichun Qian, Hongyu Zhang, Beijun Shen, Xiaodong Gu
 
-- <strong><span style="color: #03396c;">Dockerless: Environment-Free Program Verifier for Coding Agents</span></strong>  
-  [EMNLP 2026](https://arxiv.org/abs/2606.28436)  
-  Wenhao Zeng†, <u><strong>Yuling Shi</strong></u>†, Xiaodong Gu, Chao Hu, Chaofan Wang, Yuhao Cui, Hongting Zhou, Mengnan Qi, Jianqiao Wangni, Zhaojian Yu, Shuzheng Gao, Kai Cai, Shilin He
+- <strong><span style="color: #03396c;">CodeOCR: On the Effectiveness of Vision Language Models in Code Understanding</span></strong>  
+  [ISSTA 2026](https://arxiv.org/abs/2602.01785)  
+  <u><strong>Yuling Shi</strong></u>, Chaoxiang Xie, Zhensu Sun, Yeheng Chen, Chenxu Zhang, Longfei Yun, Chengcheng Wan, Hongyu Zhang, David Lo, Xiaodong Gu
+
+- <strong><span style="color: #03396c;">LLM Agents Can See Code Repositories</span></strong>  
+  [ASE 2026](https://arxiv.org/abs/2606.14061)  
+  Dongjian Ma, Silin Chen, Yufei Yang, <u><strong>Yuling Shi</strong></u>, Yanfu Yan, Xiaodong Gu
+
+- <strong><span style="color: #03396c;">SWE-Pruner Pro: The Coder LLM Already Knows What to Prune</span></strong><br>
+  [EACL 2027 Findings](https://arxiv.org/abs/2607.18213)<br>
+  Yuhang Wang†, <u><strong>Yuling Shi</strong></u>†, Shaoqiu Zhang, Jialiang Liang, Shilin He, Siyu Ye, Yuting Chen, Kai Cai, Xiaodong Gu
 
 - <strong><span style="color: #03396c;">FastContext: Training Efficient Repository Explorer for Coding Agents</span></strong>  
   [EMNLP 2026 Findings](https://arxiv.org/pdf/2606.14066v1)  
   Shaoqiu Zhang†, Maoquan Wang†, <u><strong>Yuling Shi</strong></u>†, Yuhang Wang, Xiaodong Gu, Yongqiang Yao, Rao Fu, Shengyu Fu
 
+- <strong><span style="color: #03396c;">Dockerless: Environment-Free Program Verifier for Coding Agents</span></strong>  
+  [EMNLP 2026](https://arxiv.org/abs/2606.28436)  
+  Wenhao Zeng†, <u><strong>Yuling Shi</strong></u>†, Xiaodong Gu, Chao Hu, Chaofan Wang, Yuhao Cui, Hongting Zhou, Mengnan Qi, Jianqiao Wangni, Zhaojian Yu, Shuzheng Gao, Kai Cai, Shilin He
+
+<details class="pub-collapsible" markdown="1">
+<summary><strong>Other Peer Reviewed Papers</strong> — click to expand</summary>
+
+- <strong><span style="color: #03396c;">SWE-Bench ProMax: Benchmarking Agents on Large-Scale Multilingual Code Refactoring</span></strong><br>
+  [COLM 2026](https://arxiv.org/pdf/2608.09802)<br>
+  <u><strong>Yuling Shi</strong></u>† Jinghan Xu†, Kelin Fu, Wenhao Zeng, Yingwei Ma, Shilin He, Lei Zhang, Yue Liu, Zelin Zhao, Terry Yue Zhuo, Jialun Cao, Siyu Ye, Tianyu Liu, Kai Cai, Shing-Chi Cheung, Xiaodong Gu
+
 - <strong><span style="color: #03396c;">Reward-Decomposed Reinforcement Learning for Immersive Video Role-Playing</span></strong>  
   [EMNLP 2026](https://arxiv.org/abs/2605.04733)  
   Miao Wang†, <u><strong>Yuling Shi</strong></u>†, Yijiang Li, Yeheng Chen, Xiaodong Gu, Bin Li, Bo Gao, Jun Wang, Zengxin Han, Jingtong Wu, Yaduan Ruan
-
-- <strong><span style="color: #03396c;">CodeOCR: On the Effectiveness of Vision Language Models in Code Understanding</span></strong>  
-  [ISSTA 2026](https://arxiv.org/abs/2602.01785)  
-  <u><strong>Yuling Shi</strong></u>, Chaoxiang Xie, Zhensu Sun, Yeheng Chen, Chenxu Zhang, Longfei Yun, Chengcheng Wan, Hongyu Zhang, David Lo, Xiaodong Gu
 
 - <strong><span style="color: #03396c;">SWE-QA: Can Language Models Answer Repository-level Code Questions?</span></strong>  
   [ACL 2026 Findings](https://arxiv.org/abs/2509.14635)  
@@ -264,10 +419,6 @@ My research focuses on **LLM for Code** — enabling large language models to ef
 - <strong><span style="color: #03396c;">ShredBench: Evaluating the Semantic Reasoning Capabilities of Multimodal LLMs in Document Reconstruction</span></strong>  
   [ACL 2026 Findings](https://arxiv.org/abs/2604.23813)  
   Zichun Guo†, <u><strong>Yuling Shi</strong></u>†, Wenhao Zeng, Chao Hu, Haotian Lin, Terry Yue Zhuo, Jiawei Chen, Xiaodong Gu, Wenping Ma
-
-- <strong><span style="color: #03396c;">LongCodeZip: Compress Long Context for Code Language Models</span></strong>  
-  [ASE 2025](https://arxiv.org/abs/2510.00446)  
-  <u><strong>Yuling Shi</strong></u>, Yichun Qian, Hongyu Zhang, Beijun Shen, Xiaodong Gu
 
 - <strong><span style="color: #03396c;">Progressive Supernet Training for Efficient Visual Autoregressive Modeling</span></strong>  
   [CVPR 2026](https://arxiv.org/abs/2511.16546)  
@@ -285,16 +436,9 @@ My research focuses on **LLM for Code** — enabling large language models to ef
   [ICSE 2025](https://www.computer.org/csdl/proceedings-article/icse/2025/056900a051/215aWoRvPCE)   
   <u><strong>Yuling Shi</strong></u>, Hongyu Zhang, Chengcheng Wan, Xiaodong Gu
 
-<details class="pub-collapsible" markdown="1">
-<summary><strong>Other Peer Reviewed Papers</strong> — click to expand</summary>
-
 - <strong><span style="color: #03396c;">EffiSkill: Agent Skill Based Automated Code Efficiency Optimization</span></strong>  
   [EACL 2027 Findings](https://arxiv.org/abs/2603.27850)  
   Zimu Wang†, <u><strong>Yuling Shi</strong></u>†, Mengfan Li, Zijun Liu, Jie M. Zhang, Chengcheng Wan, Xiaodong Gu
-
-- <strong><span style="color: #03396c;">SWE-Pruner Pro: The Coder LLM Already Knows What to Prune</span></strong><br>
-  [EACL 2027 Findings](https://arxiv.org/abs/2607.18213)<br>
-  Yuhang Wang†, <u><strong>Yuling Shi</strong></u>†, Shaoqiu Zhang, Jialiang Liang, Shilin He, Siyu Ye, Yuting Chen, Kai Cai, Xiaodong Gu
 
 - <strong><span style="color: #03396c;">Are Performance-Optimization Benchmarks Reliably Measuring Coding Agents?</span></strong><br>
   [ICSE 2027](https://arxiv.org/abs/2607.01211)<br>
@@ -327,10 +471,6 @@ My research focuses on **LLM for Code** — enabling large language models to ef
 - <strong><span style="color: #03396c;">Test vs Mutant: Adversarial LLM Agents for Robust Unit Test Generation</span></strong>  
   [ISSTA 2026](https://arxiv.org/abs/2602.08146)  
   Pengyu Chang, Yixiong Fang, Silin Chen, <u><strong>Yuling Shi</strong></u>, Beijun Shen, Xiaodong Gu
-
-- <strong><span style="color: #03396c;">LLM Agents Can See Code Repositories</span></strong>  
-  [ASE 2026](https://arxiv.org/abs/2606.14061)  
-  Dongjian Ma, Silin Chen, Yufei Yang, <u><strong>Yuling Shi</strong></u>, Yanfu Yan, Xiaodong Gu
 
 - <strong><span style="color: #03396c;">Mirror-Fusion Attention for Reflection-Aware Self-Supervised Representation Learning</span></strong>  
   [ECML-PKDD 2026](https://arxiv.org/abs/2607.00850)  
@@ -428,6 +568,13 @@ My research focuses on **LLM for Code** — enabling large language models to ef
   [Preprint](https://arxiv.org/abs/2609.02783)<br>
   <u><strong>Yuling Shi</strong></u>, Zhensu Sun, Junsen Dong, Chengcheng Wan, David Lo, Xiaodong Gu
 
+- <strong><span style="color: #03396c;">SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents</span></strong>  
+  [Preprint](https://arxiv.org/abs/2601.16746)  
+  Yuhang Wang†, <u><strong>Yuling Shi</strong></u>†, Mo Yang, Rongrui Zhang, Shilin He, Heng Lian, Yuting Chen, Siyu Ye, Kai Cai, Xiaodong Gu
+
+<details class="pub-collapsible" markdown="1">
+<summary><strong>Other Preprints</strong> — click to expand</summary>
+
 - <strong><span style="color: #03396c;">Code Is More Than Text: Uncertainty Estimation for Code Generation</span></strong>  
   [Preprint](https://arxiv.org/abs/2606.09577)  
   <u><strong>Yuling Shi</strong></u>†, Caiqi Zhang†, Yuexian Li, Haopeng Wang, Yeheng Chen, Nigel Collier, Xiaodong Gu
@@ -435,13 +582,6 @@ My research focuses on **LLM for Code** — enabling large language models to ef
 - <strong><span style="color: #03396c;">CrossSWE: Benchmarking Cross-Repository Joint Development for Coding Agents</span></strong><br>
   [Preprint](https://arxiv.org/abs/2611.01484)<br>
   Silin Chen†, <u><strong>Yuling Shi</strong></u>†, Heng Lian, Zihan Zhang, Xiaodong Gu, Haotian Lin, Zhensu Sun
-
-- <strong><span style="color: #03396c;">SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents</span></strong>  
-  [Preprint](https://arxiv.org/abs/2601.16746)  
-  Yuhang Wang†, <u><strong>Yuling Shi</strong></u>†, Mo Yang, Rongrui Zhang, Shilin He, Heng Lian, Yuting Chen, Siyu Ye, Kai Cai, Xiaodong Gu
-
-<details class="pub-collapsible" markdown="1">
-<summary><strong>Other Preprints</strong> — click to expand</summary>
 
 - <strong><span style="color: #03396c;">Reasoning Patterns for Efficient AI Coding: An Empirical Study</span></strong><br>
   [Preprint](https://arxiv.org/abs/2610.34943)<br>
