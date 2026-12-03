@@ -16,7 +16,7 @@ We have multiple potential projects available with abundant computing resources!
 
 ## 🔬 Research Overview
 
-My research focuses on **LLM-based coding agents**—progressing from **correctness**, to **efficiency**, and next, **reliability**. Building on earlier work on producing and debugging code accurately, my current focus is making coding agents cheaper to run, evaluate, and train (illustrated below). Looking ahead, I aim to strengthen their reliability, particularly through **verification**.
+My research focuses on **LLM-based coding agents**, moving from **correctness** (code generation, debugging, and evaluation) to **efficiency** (cheaper execution, evaluation, and training), as illustrated below, and next toward **reliability** via **verification**.
 
 {% comment %}
 {::nomarkdown}
