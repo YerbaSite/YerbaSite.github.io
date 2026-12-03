@@ -218,6 +218,7 @@ My research focuses on **LLM-based coding agents**—progressing from **correctn
   box-shadow: 0 1px 4px rgba(0,0,0,0.08);
   border: 1px solid #cbd5e1;
   background: #f1f5f9; color: #1e293b;
+  justify-content: center; min-width: 110px; box-sizing: border-box;
 }
 .htree .nd-rq {
   font-weight: 600; font-size: 0.78rem;
@@ -257,7 +258,46 @@ My research focuses on **LLM-based coding agents**—progressing from **correctn
 <div class="htree">
 <ul>
   <li>
-    <span class="nd nd-root">Efficient Coding Agents</span>
+    <span class="nd nd-root">Correctness</span>
+    <ul>
+      <li>
+        <span class="nd nd-rq rq1">Generation &amp; Debugging</span>
+        <ul>
+          <li><div class="leaf-wrap"><span class="nd nd-sub">Debugging &amp; Resolution</span>
+            <div class="pills">
+              <a class="pill" href="https://arxiv.org/abs/2410.01215">🐛 MGDebugger <span class="v">ICSE '26</span></a>
+              <a class="pill" href="https://arxiv.org/abs/2507.23348">💬 SWE-Debate <span class="v">ICSE '26</span></a>
+            </div></div>
+          </li>
+          <li><div class="leaf-wrap"><span class="nd nd-sub">Code Generation</span>
+            <div class="pills">
+              <a class="pill" href="https://arxiv.org/abs/2601.00376">📝 InlineCoder <span class="v">FSE '26</span></a>
+              <a class="pill" href="https://arxiv.org/abs/2508.04295">🦀 EVOC2RUST <span class="v">ICSE '26 SEIP</span></a>
+            </div></div>
+          </li>
+        </ul>
+      </li>
+      <li>
+        <span class="nd nd-rq rq2">Evaluation &amp; Analysis</span>
+        <ul>
+          <li><div class="leaf-wrap"><span class="nd nd-sub">Benchmarking</span>
+            <div class="pills">
+              <a class="pill" href="https://arxiv.org/abs/2608.09802">🌊 SWE-Bench ProMax <span class="v">COLM '26</span></a>
+              <a class="pill" href="https://arxiv.org/abs/2509.14635">🧐 SWE-QA <span class="v">ACL '26 Findings</span></a>
+            </div></div>
+          </li>
+          <li><div class="leaf-wrap"><span class="nd nd-sub">Detection &amp; Uncertainty</span>
+            <div class="pills">
+              <a class="pill" href="https://www.computer.org/csdl/proceedings-article/icse/2025/056900a051/215aWoRvPCE">🔍 DetectCodeGPT <span class="v">ICSE '25</span></a>
+              <a class="pill" href="https://arxiv.org/abs/2606.09577">🎲 Code UE <span class="v">Preprint</span></a>
+            </div></div>
+          </li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <span class="nd nd-root">Efficiency</span>
     <ul>
       <li>
         <span class="nd nd-rq rq1">Representation</span>
