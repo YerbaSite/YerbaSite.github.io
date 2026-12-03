@@ -16,7 +16,7 @@ We have multiple potential projects available with abundant computing resources!
 
 ## 🔬 Research Overview
 
-My research focuses on **LLM for Code**, particularly on making coding agents efficient — cheaper to run and to evaluate. Looking ahead, I also want to make them reliable, especially through verification.
+My research focuses on **LLM-based coding agents**—progressing from **correctness**, to **efficiency**, and next, **reliability**. Building on earlier work on producing and debugging code accurately, my current focus is making coding agents cheaper to run, evaluate, and train (illustrated below). Looking ahead, I aim to strengthen their reliability, particularly through **verification**.
 
 {% comment %}
 {::nomarkdown}
@@ -212,6 +212,13 @@ My research focuses on **LLM for Code**, particularly on making coding agents ef
   display: inline-flex; align-items: center; padding: 5px 14px; border-radius: 20px;
   font-size: 0.78rem; line-height: 1.4; white-space: nowrap; flex-shrink: 0;
 }
+.htree .nd-root {
+  font-weight: 600; font-size: 0.78rem;
+  padding: 5px 16px; border-radius: 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  border: 1px solid #cbd5e1;
+  background: #f1f5f9; color: #1e293b;
+}
 .htree .nd-rq {
   font-weight: 600; font-size: 0.78rem;
   padding: 5px 16px; border-radius: 20px;
@@ -250,64 +257,69 @@ My research focuses on **LLM for Code**, particularly on making coding agents ef
 <div class="htree">
 <ul>
   <li>
-    <span class="nd nd-rq rq1">Representation</span>
+    <span class="nd nd-root">Efficient Coding Agents</span>
     <ul>
-      <li><div class="leaf-wrap"><span class="nd nd-sub">Context Compression</span>
-        <div class="pills">
-          <a class="pill" href="https://arxiv.org/abs/2510.00446">🗜️ LongCodeZip <span class="v">ASE '25</span></a>
-        </div></div>
+      <li>
+        <span class="nd nd-rq rq1">Representation</span>
+        <ul>
+          <li><div class="leaf-wrap"><span class="nd nd-sub">Context Compression</span>
+            <div class="pills">
+              <a class="pill" href="https://arxiv.org/abs/2510.00446">🗜️ LongCodeZip <span class="v">ASE '25</span></a>
+            </div></div>
+          </li>
+          <li><div class="leaf-wrap"><span class="nd nd-sub">Visual Representation</span>
+            <div class="pills">
+              <a class="pill" href="https://arxiv.org/abs/2602.01785">👁️ CodeOCR <span class="v">ISSTA '26</span></a>
+              <a class="pill" href="https://arxiv.org/abs/2606.14061">🗺️ SeeRepo <span class="v">ASE '26</span></a>
+            </div></div>
+          </li>
+        </ul>
       </li>
-      <li><div class="leaf-wrap"><span class="nd nd-sub">Visual Representation</span>
-        <div class="pills">
-          <a class="pill" href="https://arxiv.org/abs/2602.01785">👁️ CodeOCR <span class="v">ISSTA '26</span></a>
-          <a class="pill" href="https://arxiv.org/abs/2606.14061">🗺️ SeeRepo <span class="v">ASE '26</span></a>
-        </div></div>
+      <li>
+        <span class="nd nd-rq rq2">Execution</span>
+        <ul>
+          <li><div class="leaf-wrap"><span class="nd nd-sub">Context Pruning</span>
+            <div class="pills">
+              <a class="pill" href="https://arxiv.org/abs/2601.16746">✂️ SWE-Pruner <span class="v">ACL '26</span></a>
+              <a class="pill" href="https://arxiv.org/abs/2607.18213">✂️ SWE-Pruner Pro <span class="v">EACL '27 Findings</span></a>
+            </div></div>
+          </li>
+          <li><div class="leaf-wrap"><span class="nd nd-sub">Repo Exploration</span>
+            <div class="pills">
+              <a class="pill" href="https://arxiv.org/pdf/2606.14066v1">🚀 FastContext <span class="v">EMNLP '26 Findings</span></a>
+            </div></div>
+          </li>
+        </ul>
       </li>
-    </ul>
-  </li>
-  <li>
-    <span class="nd nd-rq rq2">Execution</span>
-    <ul>
-      <li><div class="leaf-wrap"><span class="nd nd-sub">Context Pruning</span>
-        <div class="pills">
-          <a class="pill" href="https://arxiv.org/abs/2601.16746">✂️ SWE-Pruner <span class="v">Preprint</span></a>
-          <a class="pill" href="https://arxiv.org/abs/2607.18213">✂️ SWE-Pruner Pro <span class="v">EACL '27 Findings</span></a>
-        </div></div>
+      <li>
+        <span class="nd nd-rq rq3">Evaluation</span>
+        <ul>
+          <li><div class="leaf-wrap"><span class="nd nd-sub">Early Outcome Prediction</span>
+            <div class="pills">
+              <a class="pill" href="https://arxiv.org/abs/2609.02783">⏩ EarlyEval <span class="v">Preprint</span></a>
+            </div></div>
+          </li>
+          <li><div class="leaf-wrap"><span class="nd nd-sub">Fewer Benchmark Runs</span>
+            <div class="pills">
+              <span class="pill">🧪 TITRATE</span>
+            </div></div>
+          </li>
+        </ul>
       </li>
-      <li><div class="leaf-wrap"><span class="nd nd-sub">Repo Exploration</span>
-        <div class="pills">
-          <a class="pill" href="https://arxiv.org/pdf/2606.14066v1">🚀 FastContext <span class="v">EMNLP '26 Findings</span></a>
-        </div></div>
-      </li>
-    </ul>
-  </li>
-  <li>
-    <span class="nd nd-rq rq3">Evaluation</span>
-    <ul>
-      <li><div class="leaf-wrap"><span class="nd nd-sub">Early Outcome Prediction</span>
-        <div class="pills">
-          <a class="pill" href="https://arxiv.org/abs/2609.02783">⏩ EarlyEval <span class="v">Preprint</span></a>
-        </div></div>
-      </li>
-      <li><div class="leaf-wrap"><span class="nd nd-sub">Fewer Benchmark Runs</span>
-        <div class="pills">
-          <span class="pill">🧪 TITRATE</span>
-        </div></div>
-      </li>
-    </ul>
-  </li>
-  <li>
-    <span class="nd nd-rq rq4">Training</span>
-    <ul>
-      <li><div class="leaf-wrap"><span class="nd nd-sub">Cheaper RL Feedback</span>
-        <div class="pills">
-          <a class="pill" href="https://arxiv.org/abs/2606.28436">🐳 Dockerless <span class="v">EMNLP '26</span></a>
-        </div></div>
-      </li>
-      <li><div class="leaf-wrap"><span class="nd nd-sub">Faster Env Setup</span>
-        <div class="pills">
-          <a class="pill" href="https://arxiv.org/abs/2610.33129">🔱 SpecBuild <span class="v">Preprint</span></a>
-        </div></div>
+      <li>
+        <span class="nd nd-rq rq4">Training</span>
+        <ul>
+          <li><div class="leaf-wrap"><span class="nd nd-sub">Cheaper RL Feedback</span>
+            <div class="pills">
+              <a class="pill" href="https://arxiv.org/abs/2606.28436">🐳 Dockerless <span class="v">EMNLP '26</span></a>
+            </div></div>
+          </li>
+          <li><div class="leaf-wrap"><span class="nd nd-sub">Faster Env Setup</span>
+            <div class="pills">
+              <a class="pill" href="https://arxiv.org/abs/2610.33129">🔱 SpecBuild <span class="v">Preprint</span></a>
+            </div></div>
+          </li>
+        </ul>
       </li>
     </ul>
   </li>
@@ -388,6 +400,10 @@ My research focuses on **LLM for Code**, particularly on making coding agents ef
 - <strong><span style="color: #03396c;">LLM Agents Can See Code Repositories</span></strong>  
   [ASE 2026](https://arxiv.org/abs/2606.14061)  
   Dongjian Ma, Silin Chen, Yufei Yang, <u><strong>Yuling Shi</strong></u>, Yanfu Yan, Xiaodong Gu
+
+- <strong><span style="color: #03396c;">SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents</span></strong>  
+  [ACL 2026](https://arxiv.org/abs/2601.16746)  
+  Yuhang Wang†, <u><strong>Yuling Shi</strong></u>†, Mo Yang, Rongrui Zhang, Shilin He, Heng Lian, Yuting Chen, Siyu Ye, Kai Cai, Xiaodong Gu
 
 - <strong><span style="color: #03396c;">SWE-Pruner Pro: The Coder LLM Already Knows What to Prune</span></strong><br>
   [EACL 2027 Findings](https://arxiv.org/abs/2607.18213)<br>
@@ -567,10 +583,6 @@ My research focuses on **LLM for Code**, particularly on making coding agents ef
 - <strong><span style="color: #03396c;">EarlyEval: Cheaper Agent Evaluation via Early Outcome Prediction</span></strong><br>
   [Preprint](https://arxiv.org/abs/2609.02783)<br>
   <u><strong>Yuling Shi</strong></u>, Zhensu Sun, Junsen Dong, Chengcheng Wan, David Lo, Xiaodong Gu
-
-- <strong><span style="color: #03396c;">SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents</span></strong>  
-  [Preprint](https://arxiv.org/abs/2601.16746)  
-  Yuhang Wang†, <u><strong>Yuling Shi</strong></u>†, Mo Yang, Rongrui Zhang, Shilin He, Heng Lian, Yuting Chen, Siyu Ye, Kai Cai, Xiaodong Gu
 
 <details class="pub-collapsible" markdown="1">
 <summary><strong>Other Preprints</strong> — click to expand</summary>
