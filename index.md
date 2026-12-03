@@ -707,6 +707,8 @@ My research focuses on **LLM-based coding agents**, moving from **correctness** 
 
 ## &#x1F4E3; Talks
 
+- *Making Coding Agents Cheaper to Run and Evaluate.* at Intelligent Software Engineering (iSE) Lab, University of Illinois Urbana-Champaign, December 2026
+- *Making Coding Agents Cheaper to Run and Evaluate.* at University of Chicago, December 2026
 - *Compressing Code Tokens via Visual Representations.* at SquaresLab, Carnegie Mellon University, October 2026
 - *Building Context-Efficient Coding Agents.* at JetBrains Research, July 2026
 - *Compressing Long Code Contexts for LLMs.* at Advanced Software Technologies (AST) Lab, ETH Zurich, May 2026
