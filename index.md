@@ -16,7 +16,7 @@ We have multiple potential projects available with abundant computing resources!
 
 ## 🔬 Research Overview
 
-My research focuses on **LLM-based coding agents**, moving from **correctness** (code generation, debugging, and evaluation) to **efficiency** (cheaper execution, evaluation, and training), as illustrated below, and next toward **reliability** via **verification**.
+My research focuses on **coding agents**, spanning **correctness** (code generation, debugging, and evaluation) and **efficiency** (cheaper execution, evaluation, and training), as illustrated below. Several of these works have been adopted in industry, including at <svg width="13" height="13" viewBox="0 0 21 21" style="vertical-align: -2px; margin-right: 2px;" aria-hidden="true"><rect x="1" y="1" width="9" height="9" fill="#f25022"/><rect x="11" y="1" width="9" height="9" fill="#7fba00"/><rect x="1" y="11" width="9" height="9" fill="#00a4ef"/><rect x="11" y="11" width="9" height="9" fill="#ffb900"/></svg>**Microsoft** and <svg width="13" height="13" viewBox="0 0 24 24" style="vertical-align: -2px; margin-right: 2px;" aria-hidden="true"><rect x="2" y="7" width="3.5" height="10" rx="1" fill="#325ab4"/><rect x="7.5" y="10" width="3.5" height="9" rx="1" fill="#3c8cff"/><rect x="13" y="6" width="3.5" height="11" rx="1" fill="#00c8d7"/><rect x="18.5" y="3" width="3.5" height="14" rx="1" fill="#78e6d0"/></svg>**ByteDance**.
 
 {% comment %}
 {::nomarkdown}
@@ -192,40 +192,40 @@ My research focuses on **LLM-based coding agents**, moving from **correctness** 
 }
 /* horizontal tree layout */
 .htree { display: flex; align-items: flex-start; }
-.htree ul { display: flex; flex-direction: column; padding-left: 1.5em; position: relative; list-style: none; margin: 0; }
+.htree ul { display: flex; flex-direction: column; padding-left: 1.15em; position: relative; list-style: none; margin: 0; }
 .htree > ul { padding-left: 0; }
 .htree li { display: flex; align-items: center; position: relative; padding: 0.35em 0; }
 .htree ul ul > li::before {
-  content: ''; position: absolute; left: -1em; top: 0; height: 100%;
+  content: ''; position: absolute; left: -0.8em; top: 0; height: 100%;
   border-left: 1.5px solid #c5d5e0;
 }
 .htree ul ul > li:first-child::before { top: 50%; height: 50%; }
 .htree ul ul > li:last-child::before { height: 50%; }
 .htree ul ul > li:only-child::before { display: none; }
 .htree ul ul > li::after {
-  content: ''; position: absolute; left: -1em; top: 50%;
-  width: 1em; border-top: 1.5px solid #c5d5e0;
+  content: ''; position: absolute; left: -0.8em; top: 50%;
+  width: 0.8em; border-top: 1.5px solid #c5d5e0;
 }
 .htree ul ul > li:only-child::after { display: none; }
 /* nodes */
 .htree .nd {
-  display: inline-flex; align-items: center; padding: 5px 14px; border-radius: 20px;
-  font-size: 0.78rem; line-height: 1.4; white-space: nowrap; flex-shrink: 0;
+  display: inline-flex; align-items: center; padding: 5px 12px; border-radius: 20px;
+  font-size: 0.78rem; line-height: 1.3; white-space: nowrap; flex-shrink: 0; text-align: center;
 }
 .htree .nd-root {
-  font-weight: 600; font-size: 0.78rem;
-  padding: 5px 16px; border-radius: 20px;
+  font-weight: 600; font-size: 0.76rem;
+  padding: 5px 12px; border-radius: 18px;
   box-shadow: 0 1px 4px rgba(0,0,0,0.08);
   border: 1px solid #cbd5e1;
   background: #f1f5f9; color: #1e293b;
-  justify-content: center; min-width: 110px; box-sizing: border-box;
+  justify-content: center; min-width: 82px; box-sizing: border-box;
 }
 .htree .nd-rq {
-  font-weight: 600; font-size: 0.78rem;
-  padding: 5px 16px; border-radius: 20px;
+  font-weight: 600; font-size: 0.76rem;
+  padding: 5px 12px; border-radius: 18px;
   box-shadow: 0 1px 4px rgba(0,0,0,0.08);
   border: 1px solid #d8e4ed;
-  justify-content: center; min-width: 120px; box-sizing: border-box;
+  justify-content: center; min-width: 98px; box-sizing: border-box;
 }
 .htree .nd-rq.rq1 { background: #e8f4fd; color: #2c5282; }
 .htree .nd-rq.rq2 { background: #e0f2e9; color: #276749; }
@@ -258,10 +258,13 @@ My research focuses on **LLM-based coding agents**, moving from **correctness** 
 <div class="htree">
 <ul>
   <li>
+    <span class="nd nd-root">Coding<br>Agents</span>
+    <ul>
+  <li>
     <span class="nd nd-root">Correctness</span>
     <ul>
       <li>
-        <span class="nd nd-rq rq1">Generation &amp; Debugging</span>
+        <span class="nd nd-rq rq1">Generation &amp;<br>Debugging</span>
         <ul>
           <li><div class="leaf-wrap"><span class="nd nd-sub">Debugging &amp; Resolution</span>
             <div class="pills">
@@ -278,7 +281,7 @@ My research focuses on **LLM-based coding agents**, moving from **correctness** 
         </ul>
       </li>
       <li>
-        <span class="nd nd-rq rq2">Evaluation &amp; Analysis</span>
+        <span class="nd nd-rq rq2">Evaluation &amp;<br>Analysis</span>
         <ul>
           <li><div class="leaf-wrap"><span class="nd nd-sub">Benchmarking</span>
             <div class="pills">
@@ -363,10 +366,29 @@ My research focuses on **LLM-based coding agents**, moving from **correctness** 
       </li>
     </ul>
   </li>
+    </ul>
+  </li>
 </ul>
 </div>
 </div>
 {:/nomarkdown}
+
+## &#x1F4F0; News
+
+- <span style="color: #4f6d8c; font-weight: 600;">[2026.11]</span> Released <a href="https://huggingface.co/datasets/CrossSWE/CrossSWE-Bench">CrossSWE-Bench</a>, surpassing **13k+ downloads** on 🤗 **Hugging Face** within its first month.
+- <span style="color: #4f6d8c; font-weight: 600;">[2026.10]</span> Awarded the **National Scholarship** (top 1% among graduate students at SJTU).
+- <span style="color: #4f6d8c; font-weight: 600;">[2026.09]</span> Two papers (<a href="https://arxiv.org/abs/2606.28436">Dockerless</a> and <a href="https://arxiv.org/abs/2605.04733">EBM-RL</a>) were selected for **Oral Presentation** at **EMNLP 2026** (top 2.8% of submissions).
+- <span style="color: #4f6d8c; font-weight: 600;">[2026.09]</span> Serving as **Publicity Co-Chair** of <a href="https://conf.researchr.org/series/aiware">AIware 2027</a>.
+- <span style="color: #4f6d8c; font-weight: 600;">[2026.06]</span> <a href="https://arxiv.org/pdf/2606.14066v1">FastContext</a> reached **#1** on the <a href="https://paperswithcode.co/benchmark/swe-bench-multilingual?task=coding-agents&eval=10034">SWE-Bench Multilingual leaderboard</a> and was adopted at <svg width="13" height="13" viewBox="0 0 21 21" style="vertical-align: -2px; margin-right: 2px;" aria-hidden="true"><rect x="1" y="1" width="9" height="9" fill="#f25022"/><rect x="11" y="1" width="9" height="9" fill="#7fba00"/><rect x="1" y="11" width="9" height="9" fill="#00a4ef"/><rect x="11" y="11" width="9" height="9" fill="#ffb900"/></svg>**Microsoft**.
+- <span style="color: #4f6d8c; font-weight: 600;">[2026.06]</span> <a href="https://arxiv.org/abs/2601.16746">SWE-Pruner</a> (<a href="https://github.com/Ayanami1314/swe-pruner">300+ GitHub stars</a>) and <a href="https://arxiv.org/abs/2606.28436">Dockerless</a> were adopted at <svg width="13" height="13" viewBox="0 0 24 24" style="vertical-align: -2px; margin-right: 2px;" aria-hidden="true"><rect x="2" y="7" width="3.5" height="10" rx="1" fill="#325ab4"/><rect x="7.5" y="10" width="3.5" height="9" rx="1" fill="#3c8cff"/><rect x="13" y="6" width="3.5" height="11" rx="1" fill="#00c8d7"/><rect x="18.5" y="3" width="3.5" height="14" rx="1" fill="#78e6d0"/></svg>**ByteDance** to reduce inference cost for internal coding agents and accelerate RL model training.
+- <span style="color: #4f6d8c; font-weight: 600;">[2026.05]</span> Recognized as a **Gold Reviewer (Top Reviewer)** for **ICML 2026**.
+- <span style="color: #4f6d8c; font-weight: 600;">[2026.05]</span> Received the **Xiaomi MiMo Orbit API Research Support**.
+- <span style="color: #4f6d8c; font-weight: 600;">[2026.03]</span> Selected for the <svg width="13" height="13" viewBox="0 0 24 24" style="vertical-align: -2px; margin-right: 2px;" aria-hidden="true"><rect x="2" y="7" width="3.5" height="10" rx="1" fill="#325ab4"/><rect x="7.5" y="10" width="3.5" height="9" rx="1" fill="#3c8cff"/><rect x="13" y="6" width="3.5" height="11" rx="1" fill="#00c8d7"/><rect x="18.5" y="3" width="3.5" height="14" rx="1" fill="#78e6d0"/></svg>**ByteDance Frontier Talent Program**.
+- <span style="color: #4f6d8c; font-weight: 600;">[2026.01]</span> Awarded the **Shanghai Association for Artificial Intelligence Youth Outstanding Paper Award**.
+- <span style="color: #4f6d8c; font-weight: 600;">[2025.10]</span> <a href="https://arxiv.org/abs/2510.00446">LongCodeZip</a> ranked **#1** in Software Engineering on <svg width="13" height="13" viewBox="0 0 24 24" style="vertical-align: -2px; margin-right: 2px;" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="5" fill="#b31b1b"/><text x="12" y="17.5" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#fff">α</text></svg><a href="https://www.alphaxiv.org/abs/2510.00446">alphaXiv</a> (October 2025).
+- <span style="color: #4f6d8c; font-weight: 600;">[2025.09]</span> Received API research support from **Kimi (Moonshot AI)**.
+- <span style="color: #4f6d8c; font-weight: 600;">[2025.07]</span> <a href="https://arxiv.org/abs/2507.23361">SWE-Exp</a> reached **#1** among open-source models on the **SWE-bench** leaderboard.
+- <span style="color: #4f6d8c; font-weight: 600;">[2024.03]</span> <a href="https://arxiv.org/abs/2410.01215">MGDebugger</a> reached **#1** on the **HumanEval** and **MBPP** leaderboards.
 
 {% comment %}
 ## &#x1F4F0; News
