@@ -375,7 +375,7 @@ My research focuses on **coding agents**, spanning **correctness** (code generat
 
 ## &#x1F4F0; News
 
-- <span style="color: #4f6d8c; font-weight: 600;">[2026.11]</span> <a href="https://arxiv.org/pdf/2608.09802">SWE-Bench ProMax</a> and <a href="https://arxiv.org/abs/2601.16746">SWE-Pruner</a> were featured in the <a href="https://www.sri.inf.ethz.ch/teaching/ses2026-fall">Software Engineering Seminar</a> at <img src="./assets/img/logo-eth.svg" alt="ETH Zurich" style="height: 11px; vertical-align: -1px; margin-right: 4px;">**ETH Zurich**.
+- <span style="color: #4f6d8c; font-weight: 600;">[2026.11]</span> <a href="https://arxiv.org/pdf/2608.09802">SWE-Bench ProMax</a> and <a href="https://arxiv.org/abs/2601.16746">SWE-Pruner</a> were featured in the <a href="https://www.sri.inf.ethz.ch/teaching/ses2026-fall">Software Engineering Seminar</a> at <img src="./assets/img/logo-eth.svg" alt="ETH Zurich" style="height: 12px; vertical-align: -1.5px; margin-left: 2px;">.
 - <span style="color: #4f6d8c; font-weight: 600;">[2026.11]</span> Released <a href="https://huggingface.co/datasets/CrossSWE/CrossSWE-Bench">CrossSWE-Bench</a>, surpassing **13k+ downloads** on 🤗 **Hugging Face** within its first month.
 - <span style="color: #4f6d8c; font-weight: 600;">[2026.10]</span> Awarded the **National Scholarship** (top 1% among graduate students at SJTU).
 - <span style="color: #4f6d8c; font-weight: 600;">[2026.09]</span> Two papers (<a href="https://arxiv.org/abs/2606.28436">Dockerless</a> and <a href="https://arxiv.org/abs/2605.04733">EBM-RL</a>) were selected for **Oral Presentation** at **EMNLP 2026** (top 2.8% of submissions).
