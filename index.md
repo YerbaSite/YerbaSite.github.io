@@ -8,7 +8,11 @@ Hi, I am a final-year Ph.D. student in the [LLM for Software Engineering Lab (LL
 
 <!-- I'm also very fortunate to learn from and collaborate with [Prof. Hongyu Zhang](https://sites.google.com/site/hongyujohn/), [Prof. David Lo](http://www.mysmu.edu/faculty/davidlo/), [Prof. Shing-Chi Cheung](https://www.cse.ust.hk/~scc/), [Prof. Daniel Dajun Zeng](https://en.wikipedia.org/wiki/Daniel_Zeng), [Prof. Zhendong Su](https://people.inf.ethz.ch/suz/), [Prof. Claire Le Goues](https://clairelegoues.com/), [Prof. Nigel Collier](https://sites.google.com/site/nhcollier/) and [Prof. Julian McAuley](https://cseweb.ucsd.edu/~jmcauley/). -->
 
-Some of my recent projects can be found in my Github homepage [here](https://github.com/YerbaPage). Feel free to contact me if you are interested in my work or have any questions.
+Some of my recent projects can be found on my [GitHub](https://github.com/YerbaPage).
+
+<div style="background: #f4f7fb; border-left: 3px solid #4f6d8c; padding: 8px 12px; margin: 0.8em 0 1em; border-radius: 0 4px 4px 0;">
+<strong>I am currently on the job market</strong> for <strong>postdoctoral</strong> and <strong>industry research positions</strong> (starting in 2027). Feel free to reach out via email if you think there might be a good fit!
+</div>
 
 <!-- <div style="color: #d9534f; margin-bottom: 1em;">
 We have multiple potential projects available with abundant computing resources! If you are interested in collaboration or internship (remote is also welcome), please feel free to contact me.
