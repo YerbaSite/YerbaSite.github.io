@@ -11,7 +11,7 @@ Hi, I am a final-year Ph.D. student in the [LLM for Software Engineering Lab (LL
 Some of my recent projects can be found on my [GitHub](https://github.com/YerbaPage).
 
 <div style="background: #f4f7fb; border-left: 3px solid #4f6d8c; padding: 8px 12px; margin: 0.8em 0 1em; border-radius: 0 4px 4px 0;">
-<strong>I am currently on the job market</strong> for <strong>postdoctoral</strong> and <strong>industry research positions</strong> (starting in 2027). Feel free to reach out via email if you think there might be a good fit!
+<strong>I am currently on the job market</strong> for <strong>postdoctoral</strong> and <strong>industry research positions</strong> (starting in 2027). Here is my <a href="./assets/files/Yuling_Shi_CV.pdf"><strong>CV</strong></a>; feel free to reach out via email if you think there might be a good fit!
 </div>
 
 <!-- <div style="color: #d9534f; margin-bottom: 1em;">
@@ -755,18 +755,21 @@ My research focuses on **coding agents**, spanning **correctness** (code generat
 - Teaching Assistant for FL4207 "Application of LLMs" (Fall 2025)
 
 ## &#x1F4BC; Services
+- Publicity Co-Chair: AIware 2027
 - Conference Reviewer: NeurIPS 2026, COLM 2026, ECCV 2026, ACL 2026, AIWare 2026, ICML 2026 (Top Reviewer), ICML 2026 Workshop DL4C, CVPR 2026, ICSE 2026 (Shadow PC), ICLR 2026/2025, ARR Oct 2025
 - Journal Reviewer: TSE, TOSEM, TPAMI, TMLR
 
 ## &#x1F3C6; Awards
 - &#x1F3C6; National Scholarship (Graduate; ranked top 1% in the school), 2026
-- &#x1F3C6; ICML 2026 Top Reviewer
-- &#x1F947; Shanghai Association for Artificial Intelligence Youth Outstanding Paper Award
-- &#x1F3C6; ACM SIGSOFT ICSE 2026 CAPS Travel Grant
-- &#x1F3D3; Ninth place in Shanghai University Table Tennis Men's Singles Championship
+- &#x1F3C6; ICML 2026 Top Reviewer (Gold Reviewer), 2026
+- &#x1F947; Shanghai Association for Artificial Intelligence Youth Outstanding Paper Award, 2026
+- &#x1F3C6; ACM SIGSOFT ISSTA 2026 CAPS Travel Grant, 2026
+- &#x1F3C6; ACM SIGSOFT ICSE 2026 CAPS Travel Grant, 2026
+- &#x1F3C6; ByteDance Frontier Talent Program, 2026
+- &#x1F3D3; Ninth place in Shanghai University Table Tennis Men's Singles Championship, 2025
 - &#x1F3C6; National Scholarship (Undergraduate; ranked top 1% in the school), 2021
-- &#x1F3D3; Fifth place in Shanghai Table Tennis Doubles Championship and third place in teams representing my university 
-- &#x1F3C6; First Prize in National Olympiad in Physics at High school (Provincial Area) 
+- &#x1F3D3; Fifth place in Shanghai Table Tennis Doubles Championship and third place in teams representing my university, 2021
+- &#x1F3C6; First Prize in National Olympiad in Physics at High school (Provincial Area), 2017
 
 ## &#x1F4D6; Materials to share
 - 🔥 A curated list of papers on context compression for LLM agents, companion to our [survey](https://www.preprints.org/manuscript/202605.2065). [[Github](https://github.com/YerbaPage/Awesome-Agent-Context-Compression)]
