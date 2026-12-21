@@ -327,13 +327,15 @@ My research focuses on **coding agents**, spanning **correctness** (code generat
         <ul>
           <li><div class="leaf-wrap"><span class="nd nd-sub">Context Pruning</span>
             <div class="pills">
-              <a class="pill" href="https://arxiv.org/abs/2601.16746">✂️ SWE-Pruner <span class="v">ACL '26</span></a>
+              <!-- <a class="pill" href="https://arxiv.org/abs/2601.16746">✂️ SWE-Pruner <span class="v">ACL '26</span></a> -->
+              <a class="pill" href="https://arxiv.org/abs/2601.16746">✂️ SWE-Pruner <span class="v">arXiv</span></a>
               <a class="pill" href="https://arxiv.org/abs/2607.18213">✂️ SWE-Pruner Pro <span class="v">EACL '27 Findings</span></a>
             </div></div>
           </li>
           <li><div class="leaf-wrap"><span class="nd nd-sub">Repo Exploration</span>
             <div class="pills">
-              <a class="pill" href="https://arxiv.org/pdf/2606.14066v1">🚀 FastContext <span class="v">EMNLP '26 Findings</span></a>
+              <!-- <a class="pill" href="https://arxiv.org/pdf/2606.14066v1">🚀 FastContext <span class="v">EMNLP '26 Findings</span></a> -->
+              <a class="pill" href="https://arxiv.org/pdf/2606.14066v1">🚀 FastContext <span class="v">arXiv</span></a>
             </div></div>
           </li>
         </ul>
@@ -480,9 +482,11 @@ My research focuses on **coding agents**, spanning **correctness** (code generat
   [COLM 2026](https://arxiv.org/pdf/2608.09802)<br>
   <u><strong>Yuling Shi</strong></u>† Jinghan Xu†, Kelin Fu, Wenhao Zeng, Yingwei Ma, Shilin He, Lei Zhang, Yue Liu, Zelin Zhao, Terry Yue Zhuo, Jialun Cao, Siyu Ye, Tianyu Liu, Kai Cai, Shing-Chi Cheung, Xiaodong Gu
 
+{% comment %}
 - <strong><span style="color: #03396c;">SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents</span></strong>  
   [ACL 2026](https://arxiv.org/abs/2601.16746)  
   Yuhang Wang†, <u><strong>Yuling Shi</strong></u>†, Mo Yang, Rongrui Zhang, Shilin He, Heng Lian, Yuting Chen, Siyu Ye, Kai Cai, Xiaodong Gu
+{% endcomment %}
 
 - <strong><span style="color: #03396c;">Dockerless: Environment-Free Program Verifier for Coding Agents</span></strong>  
   [EMNLP 2026](https://arxiv.org/abs/2606.28436)  
@@ -496,9 +500,11 @@ My research focuses on **coding agents**, spanning **correctness** (code generat
   [EACL 2027 Findings](https://arxiv.org/abs/2607.18213)<br>
   Yuhang Wang†, <u><strong>Yuling Shi</strong></u>†, Shaoqiu Zhang, Jialiang Liang, Shilin He, Siyu Ye, Yuting Chen, Kai Cai, Xiaodong Gu
 
+{% comment %}
 - <strong><span style="color: #03396c;">FastContext: Training Efficient Repository Explorer for Coding Agents</span></strong>  
   [EMNLP 2026 Findings](https://arxiv.org/pdf/2606.14066v1)  
   Shaoqiu Zhang†, Maoquan Wang†, <u><strong>Yuling Shi</strong></u>†, Yuhang Wang, Xiaodong Gu, Yongqiang Yao, Rao Fu, Shengyu Fu
+{% endcomment %}
 
 - <strong><span style="color: #03396c;">SWE-QA: Can Language Models Answer Repository-level Code Questions?</span></strong>  
   [ACL 2026 Findings](https://arxiv.org/abs/2509.14635)  
