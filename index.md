@@ -381,6 +381,7 @@ My research focuses on **coding agents**, spanning **correctness** (code generat
 
 ## &#x1F4F0; News
 
+- <span style="color: #4f6d8c; font-weight: 600;">[2026.12]</span> Recognized as a [**Great Reviewer**](https://stats.aclrollingreview.org/iterations/2026/october/) for **ACL Rolling Review (October 2026)**.
 - <span style="color: #4f6d8c; font-weight: 600;">[2026.11]</span> Released <a href="https://huggingface.co/datasets/CrossSWE/CrossSWE-Bench">CrossSWE-Bench</a>, surpassing **20k+ monthly downloads** on 🤗 **Hugging Face**.
 - <span style="color: #4f6d8c; font-weight: 600;">[2026.10]</span> Awarded the **National Scholarship** (top 1% among graduate students at SJTU).
 - <span style="color: #4f6d8c; font-weight: 600;">[2026.09]</span> Two papers (<a href="https://arxiv.org/abs/2606.28436">Dockerless</a> and <a href="https://arxiv.org/abs/2605.04733">EBM-RL</a>) were selected for **Oral Presentation** at **EMNLP 2026** (top 2.8% of submissions).
@@ -762,10 +763,11 @@ My research focuses on **coding agents**, spanning **correctness** (code generat
 
 ## &#x1F4BC; Services
 - Publicity Co-Chair: AIware 2027
-- Conference Reviewer: NeurIPS 2026, COLM 2026, ECCV 2026, ACL 2026, AIWare 2026, ICML 2026 (Top Reviewer), ICML 2026 Workshop DL4C, CVPR 2026, ICSE 2026 (Shadow PC), ICLR 2026/2025, ARR Oct 2025
+- Conference Reviewer: NeurIPS 2026, COLM 2026, ECCV 2026, ACL 2026, AIWare 2026, ICML 2026 (Top Reviewer), ICML 2026 Workshop DL4C, CVPR 2026, ICSE 2026 (Shadow PC), ICLR 2026/2025, ARR Oct 2026 (Great Reviewer), ARR Oct 2025
 - Journal Reviewer: TSE, TOSEM, TPAMI, TMLR
 
 ## &#x1F3C6; Awards
+- &#x1F3C6; ACL Rolling Review Great Reviewer (October Cycle), 2026
 - &#x1F3C6; National Scholarship (Graduate; ranked top 1% in the school), 2026
 - &#x1F3C6; ICML 2026 Top Reviewer (Gold Reviewer), 2026
 - &#x1F947; Shanghai Association for Artificial Intelligence Youth Outstanding Paper Award, 2026
